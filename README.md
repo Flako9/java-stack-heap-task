@@ -2,4 +2,4 @@
 
 My solution for the memory visualization task.
 
-![Diagram](./diagram.png)
+![Diagram](./stack-heap-diagram.png)
